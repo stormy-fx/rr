@@ -1,0 +1,54 @@
+[
+  {
+    "uid": "8563476505",
+    "password": "GLORY_PRO_5lVwcPuh",
+    "account_id": 19421130150,
+    "nickname": "GLORY¹⁶⁴⁶",
+    "region": "IND",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyMTEzMDE1MCwibmlja25hbWUiOiJkaWw2YW1ENjJvSGpqb2JuMElhNGhBPT0iLCJub3RpX3JlZ2lvbiI6IklORCIsImxvY2tfcmVnaW9uIjoiSU5EIiwiZXh0ZXJuYWxfaWQiOiI0ZjZlYzA1NjAwNTMyZjAzMmQyMjY4ZmFmMTI4YmQ4MSIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMzQuMjEiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTI2OSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IklOIiwiZXh0ZXJuYWxfdWlkIjo4NTYzNDc2NTA1LCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6NCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjMsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU1IiwiZXhwIjoxNzk3MjA2MDAwfQ.qjdf8YvrwR7vQYsl6nzxSj6rkv0x5lLXs6HGhm82HqM",
+    "level": 1,
+    "exp": 0,
+    "likes": 0,
+    "created_at": "2026-12-13 21:23:23",
+    "game_uid": "19421130150"
+  },
+  {
+    "uid": "8563476558",
+    "password": "GLORY_PRO_6fGFyEo1",
+    "account_id": 19421130251,
+    "nickname": "么GLORY⁸⁵⁹ツ",
+    "region": "IND",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyMTEzMDI1MSwibmlja25hbWUiOiIxZHk5ZjNWM01UcUF1ZHlFNWRIYnM0aUZ1dVk9Iiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiODcyYThkNjZlMzAyYmM3NDllZmIyM2ZlMjU5ZmQzMTIiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM0LjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJJTiIsImV4dGVybmFsX3VpZCI6ODU2MzQ3NjU1OCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzIwNjAwMX0.DjU_dhQQ2pAvBNwuxSgQrc31dRXLj_3coV7xHK_o-TE",
+    "level": 1,
+    "exp": 0,
+    "likes": 0,
+    "created_at": "2026-12-13 21:23:23",
+    "game_uid": "19421130251"
+  },
+  {
+    "uid": "8563476622",
+    "password": "GLORY_PRO_HrDkeDAR",
+    "account_id": 19421130412,
+    "nickname": "GLORY⁵⁷⁶⁶",
+    "region": "IND",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyMTEzMDQxMiwibmlja25hbWUiOiJkaWw2YW1EYTR0YUF1ZE9FNWRMYnM0Yz0iLCJub3RpX3JlZ2lvbiI6IklORCIsImxvY2tfcmVnaW9uIjoiSU5EIiwiZXh0ZXJuYWxfaWQiOiI5ZGJkNzRmMzVkMzUxZDg0OGVlMGVhYzJhNmU2MDA2YyIsImV4dGVybmFsX3R5cGUiOjQsInBsYXRfaWQiOjEsImNsaWVudF92ZXJzaW9uIjoiMS4xMzQuMjEiLCJjbGllbnRfdmVyc2lvbl9jb2RlIjoiMjAxOTEyMTI2OSIsImVtdWxhdG9yX3Njb3JlIjowLCJpc19lbXVsYXRvciI6ZmFsc2UsImNvdW50cnlfY29kZSI6IklOIiwiZXh0ZXJuYWxfdWlkIjo4NTYzNDc2NjIyLCJyZWdfYXZhdGFyIjoxMDIwMDAwMDcsInNvdXJjZSI6NCwibG9ja19yZWdpb25fdGltZSI6MCwiY2xpZW50X3R5cGUiOjIsInNpZ25hdHVyZV9tZDUiOiI3NDI4YjI1M2RlZmMxNjQwMThjNjA0YTFlYmJmZWJkZiIsInVzaW5nX3ZlcnNpb24iOjMsInJlbGVhc2VfY2hhbm5lbCI6ImFuZHJvaWQiLCJyZWxlYXNlX3ZlcnNpb24iOiJPQjU1IiwiZXhwIjoxNzk3MjA2MDAyfQ.2g5RZa-4a1F9gOCflKcEad9_ZujD4sjrgEusPW0OtF4",
+    "level": 1,
+    "exp": 0,
+    "likes": 0,
+    "created_at": "2026-12-13 21:23:24",
+    "game_uid": "19421130412"
+  },
+  {
+    "uid": "8563476738",
+    "password": "GLORY_PRO_TBsgPziX",
+    "account_id": 19421130636,
+    "nickname": "乂GLORY⁸⁵⁵乂",
+    "region": "IND",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyMTEzMDYzNiwibmlja25hbWUiOiIxZHkzZjNWM01UcUF1ZHlFNWRIYnM0U0NnT0E9Iiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiMzM3ODZhZWQ0ZmNjYmQyYzc4ZWNmMTMzNGJlYWM5ODMiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTM0LjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJJTiIsImV4dGVybmFsX3VpZCI6ODU2MzQ3NjczOCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzIwNjAwM30.Q8U4VWu76uBm-DuiNPG8n5v_cAyQD6XFxE19tjvJHX4",
+    "level": 1,
+    "exp": 0,
+    "likes": 0,
+    "created_at": "2026-12-13 21:23:26",
+    "game_uid": "19421130636"
+  }
+]
